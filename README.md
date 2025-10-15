@@ -1,0 +1,2 @@
+# MindSpeed-LLM
+mindspeed zy
